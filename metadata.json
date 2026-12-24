@@ -1,0 +1,6 @@
+{
+  "name": "QR Studio",
+  "description": "Create clean, high-quality QR codes from text or URLs with optional AES-256 encryption key protection. Preview, download in PNG or SVG, and unlock encrypted QR codes directly in your browser.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
